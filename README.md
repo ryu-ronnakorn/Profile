@@ -42,6 +42,7 @@ A working hardware prototype that combines **220 V AC motor control behind optoc
 
 | When | Event | Result / Role |
 |---|---|---|
+| <!-- TODO: month / year --> | Startup Thailand League (NIA) | Participant: university startup competition, startup idea and pitch <!-- TODO: team / idea name --> |
 | Dec 2024 – Jan 2025 | E-SAN Agricultural Innovation Hackathon | 🥉 **2nd Runner-up**: crop-prediction + farmer marketplace app |
 | Sep 2023 | Thailand Cyber Top Talent 2023 (NCSA & Huawei) | Team member: CTF, network & web security |
 | Jul 2023 | 4th Kibo Robot Programming Challenge (JAXA & NSTDA) | Participant: Java control of the Astrobee robot in an ISS simulation |
