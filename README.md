@@ -2,7 +2,7 @@
 
 ### Industrial Electrical Engineering Student · Embedded Systems · PLC & Automation · Power Electronics
 
-Engineering student in **Industrial and Power Engineering** at **King Mongkut's University of Technology North Bangkok (KMUTNB)**. I build hardware + firmware projects with microcontrollers, motors and sensors, and I study power electronics for high-voltage applications. I'm looking for an **Embedded Systems / IoT / Electronics / Robotics internship**.
+Engineering student in **Industrial Electrical and Energy Engineering** at **King Mongkut's University of Technology North Bangkok (KMUTNB)**. I build hardware + firmware projects with microcontrollers, motors and sensors, and I study power electronics for high-voltage applications. I'm looking for an **Embedded Systems / IoT / Electronics / Robotics internship**.
 
 I learn best by building. I choose the parts, design the circuit, write the spec and firmware, assemble the hardware, and debug the whole system until it works.
 
@@ -24,7 +24,7 @@ I learn best by building. I choose the parts, design the circuit, write the spec
 
 | Project | What it is | Status |
 |---|---|---|
-| [**FY-180 Humbucker Winding Machine**](https://github.com/ryu-ronnakorn/Arduino-Winding-Machine) | Arduino upgrade of a guitar-pickup coil winder: isolated TRIAC speed control, AS5600 turn counting with auto-stop, spindle-synced stepper traverse, LCD + keypad UI, plus a bench-test sketch for each of 9 devices | 🟡 Prototype / In Progress |
+| [**FY-180 Humbucker Winding Machine**](https://github.com/ryu-ronnakorn/Arduino-Winding-Machine) | Arduino upgrade of a guitar-pickup coil winder: isolated TRIAC speed control, AS5600 turn counting with auto-stop, spindle-synced stepper traverse, LCD + keypad UI, plus a bench-test sketch for each of 9 devices | 🟢 Completed Prototype |
 | [**FX5U Bottle Injection Machine**](https://github.com/ryu-ronnakorn/FX5U-Bottle-Machine) | Mitsubishi FX5U ladder program + 2-page GOT HMI: injection-moulding sequence, interlocks, step-timeout alarms, quality reject, lot counting and NG % | 🟢 Completed (simulation) |
 | [**Bipolar Pulsed-Power Ozone Generator**](https://github.com/ryu-ronnakorn/Bipolar-Pulsed-Power-Research) | Research on boost-converter pulsed power for DBD ozone reactors: 6 V → 750 V pulse-stage design calculation, review of 11 papers | 🔵 Research |
 | [**VibeSpine – Smart Back Support**](https://github.com/ryu-ronnakorn/VibeSpine-Smart-Back-Support) | Wearable posture monitor: IMU, vibration feedback, Bluetooth app | ⚪ Concept |
@@ -51,12 +51,12 @@ A working hardware prototype that combines **220 V AC motor control behind optoc
 ## 🎓 Education
 
 **King Mongkut's University of Technology North Bangkok (KMUTNB)**
-Bachelor of Engineering – Industrial and Power Engineering · 2024 – present
+Bachelor of Engineering – Industrial Electrical and Energy Engineering · 2024 – present
 
 ## 📫 Contact
 
 - Email: [l.ryu.ronnakorn.l@gmail.com](mailto:l.ryu.ronnakorn.l@gmail.com)
-- LinkedIn: [linkedin.com/in/rsuthapornnakul](https://www.linkedin.com/in/rsuthapornnakul)
+- LinkedIn: [linkedin.com/in/ronnakorn-suthapornnakul](https://www.linkedin.com/in/ronnakorn-suthapornnakul)
 - GitHub: [@ryu-ronnakorn](https://github.com/ryu-ronnakorn)
 
 ---
