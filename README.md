@@ -30,7 +30,7 @@ I learn best by building. I choose the parts, design the circuit, write the spec
 | [**FX5U Bottle Injection Machine**](https://github.com/ryu-ronnakorn/FX5U-Bottle-Machine) | Mitsubishi FX5U ladder program + 2-page GOT HMI: injection-moulding sequence, interlocks, step-timeout alarms, quality reject, lot counting and NG % | 🟢 Completed (simulation) |
 | [**Bipolar Pulsed-Power Ozone Generator**](https://github.com/ryu-ronnakorn/Bipolar-Pulsed-Power-Research) | Research on boost-converter pulsed power for DBD ozone reactors: 6 V → 750 V pulse-stage design calculation, review of 11 papers | 🔵 Research |
 | [**VibeSpine – Smart Back Support**](https://github.com/ryu-ronnakorn/VibeSpine-Smart-Back-Support) | Wearable posture monitor: IMU, vibration feedback, Bluetooth app | ⚪ Concept |
-| [**AI Root Cause Advisor**](https://github.com/ryu-ronnakorn/AI-Root-Cause-Advisor) | Production-line monitoring concept linking KPIs (OEE, MTBF) to likely root causes | ⚪ Concept |
+| [**AI Root Cause Advisor**](https://github.com/ryu-ronnakorn/AI-Root-Cause-Advisor) | Production-line monitoring concept linking KPIs (OEE, MTBF) to likely root causes | 🟠 In Design |
 
 ### ⭐ Highlight: FY-180 Winding Machine
 A working hardware prototype that combines **220 V AC motor control behind optocouplers**, **magnetic-encoder feedback**, and **synchronized stepper motion** (0.000625 mm/step) on one Arduino Uno, with a fault-handling state machine and power-loss recovery.
