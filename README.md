@@ -45,6 +45,7 @@ A working hardware prototype that combines **220 V AC motor control behind optoc
 | When | Event | Result / Role |
 |---|---|---|
 | Jul 2026 | [Delta Academy Training Program](certificates/delta-academy-2026.jpg) (Delta Electronics Thailand, at KMUTNB) | ✅ **Passed the technical project assessment** by the Delta Automation Expert Committee (18-hour program) |
+| 2026 | [Interim CEO Program](certificates/interim-ceo-program-2026.jpg) – Reinventing University Project 2026 (KMUTNB Techno Park & ISAAC) | Participant: research and innovation commercialization |
 | Apr 2026 | [Regional Pitching – Startup Thailand League 2026](certificates/startup-thailand-league-2026.jpg) (10th, NIA) | Participant, team **I_KARE**: pitched [VibeSpine](https://github.com/ryu-ronnakorn/VibeSpine-Smart-Back-Support), a smart back-support wearable |
 | Dec 2024 – Jan 2025 | [E-SAN Agricultural Innovation Hackathon](certificates/esan-hackathon-2025.jpg) (Huawei, SUT & SEDA) | 🥉 **2nd Runner-up**: crop-prediction + farmer marketplace app |
 | Sep 2023 | Thailand Cyber Top Talent 2023 (NCSA & Huawei) | Team member: CTF, network & web security |
