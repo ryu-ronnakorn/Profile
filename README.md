@@ -2,7 +2,9 @@
 
 ### Industrial Electrical Engineering Student · Embedded Systems · PLC & Automation · Power Electronics
 
-Engineering student in **Industrial Electrical and Energy Engineering** at **King Mongkut's University of Technology North Bangkok (KMUTNB)**. I build hardware + firmware projects with microcontrollers, motors and sensors, and I study power electronics for high-voltage applications. I'm looking for an **Embedded Systems / IoT / Electronics / Robotics internship**.
+Engineering student in **Industrial Electrical and Energy Engineering** at **King Mongkut's University of Technology North Bangkok (KMUTNB)**. I build hardware + firmware projects with microcontrollers, motors and sensors, and I study power electronics for high-voltage applications. I'm looking for an **Electrical, Automation or Embedded Systems internship**.
+
+📅 **Available for a summer internship: 20 April – 16 June 2027** (240–300 hours)
 
 I learn best by building. I choose the parts, design the circuit, write the spec and firmware, assemble the hardware, and debug the whole system until it works.
 
@@ -18,7 +20,7 @@ I learn best by building. I choose the parts, design the circuit, write the spec
 | Electronics | Opto-isolated TRIAC phase control, zero-cross detection, stepper drivers, sensor interfacing |
 | Power electronics | Boost-converter pulse design, resonant inverter basics, DBD/ozone power supplies |
 | Hardware | AS5600 encoder, A4988 + NEMA 17, PCF8574 I²C expanders, LCD, keypads, relays |
-| Tools | Arduino IDE, VS Code, Git/GitHub, LTspice, SMath Studio, OrCAD, Fusion 360, Factory IO, MATLAB/Simulink <!-- TODO: keep only tools you can actually use --> |
+| Tools | Arduino IDE, VS Code, Git/GitHub, LTspice, SMath Studio, OrCAD, Fusion 360, Factory IO, MATLAB/Simulink |
 
 ## 🚀 Featured Projects
 
@@ -42,8 +44,9 @@ A working hardware prototype that combines **220 V AC motor control behind optoc
 
 | When | Event | Result / Role |
 |---|---|---|
-| Apr 2026 | Regional Pitching – Startup Thailand League 2026 (10th, NIA) | Participant, team **I_KARE**: pitched a startup idea at the regional round <!-- TODO: one line on what I_KARE does --> |
-| Dec 2024 – Jan 2025 | E-SAN Agricultural Innovation Hackathon | 🥉 **2nd Runner-up**: crop-prediction + farmer marketplace app |
+| Jul 2026 | [Delta Academy Training Program](certificates/delta-academy-2026.jpg) (Delta Electronics Thailand, at KMUTNB) | ✅ **Passed the technical project assessment** by the Delta Automation Expert Committee (18-hour program) |
+| Apr 2026 | [Regional Pitching – Startup Thailand League 2026](certificates/startup-thailand-league-2026.jpg) (10th, NIA) | Participant, team **I_KARE**: pitched [VibeSpine](https://github.com/ryu-ronnakorn/VibeSpine-Smart-Back-Support), a smart back-support wearable |
+| Dec 2024 – Jan 2025 | [E-SAN Agricultural Innovation Hackathon](certificates/esan-hackathon-2025.jpg) (Huawei, SUT & SEDA) | 🥉 **2nd Runner-up**: crop-prediction + farmer marketplace app |
 | Sep 2023 | Thailand Cyber Top Talent 2023 (NCSA & Huawei) | Team member: CTF, network & web security |
 | Jul 2023 | 4th Kibo Robot Programming Challenge (JAXA & NSTDA) | Participant: Java control of the Astrobee robot in an ISS simulation |
 | Dec 2022 | Energy NEX Young Innovators Bootcamp (New Energy Nexus) | Participant: cleantech ideation and pitching |
@@ -61,4 +64,4 @@ Bachelor of Engineering – Industrial Electrical and Energy Engineering · 2024
 
 ---
 
-> Open to Embedded Systems, IoT, Electronics and Robotics internship opportunities.
+> Open to Electrical, Automation, Embedded Systems and Manufacturing internship opportunities (20 April – 16 June 2027).
