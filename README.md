@@ -20,7 +20,11 @@ I learn best by building. I choose the parts, design the circuit, write the spec
 | Electronics | Opto-isolated TRIAC phase control, zero-cross detection, stepper drivers, sensor interfacing |
 | Power electronics | Boost-converter pulse design, resonant inverter basics, DBD/ozone power supplies |
 | Hardware | AS5600 encoder, A4988 + NEMA 17, PCF8574 I²C expanders, LCD, keypads, relays |
-| Tools | Arduino IDE, VS Code, Git/GitHub, LTspice, SMath Studio, OrCAD, Fusion 360, Factory IO, MATLAB/Simulink |
+| PLC & automation tools | GX Works3, GT Designer3, Factory IO |
+| Simulation & analysis | MATLAB/Simulink, LTspice, SMath Studio |
+| CAD & PCB design | OrCAD, Fusion 360 |
+| Development | Arduino IDE, VS Code, Git/GitHub |
+| Documentation | Microsoft Office, Canva |
 
 ## 🚀 Featured Projects
 
